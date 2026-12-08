@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated SelFold manuscript."
+title: "SelFold: Reusing Private Selections for Dynamic Ordered Dictionaries"
+type: software
+version: "2026-12-08-submission"
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/Nenko129/SelFold"
+authors:
+  - family-names: Ma
+    given-names: Siyuan
+    orcid: "https://orcid.org/0009-0004-6569-6093"
+  - family-names: Liao
+    given-names: Taoteng
+    orcid: "https://orcid.org/0009-0004-4453-8096"
+  - family-names: Li
+    given-names: Mingqian
+    orcid: "https://orcid.org/0009-0005-2792-5147"
+  - family-names: Li
+    given-names: Shichen
+    orcid: "https://orcid.org/0009-0003-8663-0862"
+  - family-names: Xu
+    given-names: Zitong
+    orcid: "https://orcid.org/0009-0007-5721-1852"
+  - family-names: Wen
+    given-names: Yanlong
+    orcid: "https://orcid.org/0000-0002-8006-9109"

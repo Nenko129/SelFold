@@ -1,0 +1,18 @@
+{
+  "source_syntax": "passed",
+  "ordered_native_build": "passed",
+  "reference_core_native_build": "passed",
+  "stable_value_native_build": "passed",
+  "resource_tests": 8,
+  "stable_sessions": 572,
+  "stable_calls": 91062,
+  "public_selection_runs": 66,
+  "public_selection_calls": 269952,
+  "network_node_runs": 120,
+  "network_rtt_runs": 288,
+  "sustained_metric_records": 114,
+  "remote_depth_metric_records": 336,
+  "history_labels_found": 0,
+  "credential_pattern_hits": 0,
+  "performance_experiments_started": 0
+}

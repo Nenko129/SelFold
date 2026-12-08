@@ -1,0 +1,10 @@
+workspace/
+reproduce_*/
+__pycache__/
+*.pyc
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.pem
+*.key
